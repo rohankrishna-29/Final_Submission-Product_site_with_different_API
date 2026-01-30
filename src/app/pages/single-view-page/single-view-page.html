@@ -1,0 +1,31 @@
+<div class="container my-5">
+  <div class="row align-items-center product-card">
+
+    <div class="col-md-6 text-center product-image">
+      <img
+        [src]="singleproduct?.image"
+        alt="{{ singleproduct?.title }}"
+        class="img-fluid"
+      />
+    </div>
+
+    <div class="col-md-6 product-details">
+      <h1 class="product-title">
+        {{ singleproduct?.title }}
+      </h1>
+
+      <p class="product-description">
+        {{ singleproduct?.description }}
+      </p>
+
+      <div class="product-price">
+        ${{ singleproduct?.price }}
+      </div>
+
+      <button class="btn btn-primary mt-3">
+        Add to Cart
+      </button>
+    </div>
+
+  </div>
+</div>
