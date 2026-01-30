@@ -1,3 +1,6 @@
+# IMPORTANT
+In case the product site or the singel view page doesn't work, please try reloading, if that doesn't work, please try pressing ctrl + S in the HTML files of the respective pages
+
 # ProductSite
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.1.0.
