@@ -15,16 +15,11 @@ export class Product {
 
     constructor(private apiservice:ApiService){}
 
-    trackById(index: number, item: any) {
-      return item.id;
-    }
-
-
     ngOnInit(){
-      this.apiservice.getProduct().subscribe((data:any)=>{
-        this.product=data;
-      });
-    }
+    this.apiservice.getProduct().subscribe((data: any)=>{
+      this.product=data.products;
+    });
+  }
 
 
 }

@@ -20,7 +20,7 @@ export class SingleViewPage {
     if(productid){
       this.apiservice.getSingleProduct(productid).subscribe((data)=>{
         this.singleproduct=data;
-        //console.log(data);
+        console.log(data);
       });
     }
   }
